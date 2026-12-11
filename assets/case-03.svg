@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 40" width="140" height="40" role="img" aria-labelledby="t3">
+  <title id="t3">Case 03</title>
+  <rect x="0.6" y="0.6" width="138.8" height="38.8" fill="#171A20" stroke="#39414F" stroke-width="1.2"/>
+  <rect x="0.6" y="0.6" width="6" height="38.8" fill="#E0A24A"/>
+  <text x="19" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="1.6" fill="#F4E7CE">CASE 03</text>
+  <rect x="120" y="17" width="5" height="5" fill="#C95A45"/>
+</svg>

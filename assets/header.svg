@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">JavaKing84 — Bebop Noir personal manifest</title>
+  <desc id="desc">Dark title card: JAVA KING 84 wordmark in ivory and amber, bounty ticket listing role, stack and status, with the line AI systems, automation and developer tools.</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="400" fill="#0B1018"/>
+  <rect width="4" height="400" fill="#E0A24A"/>
+
+  <!-- starfield -->
+  <g fill="#F4E7CE">
+    <circle cx="612" cy="58" r="1.2" opacity=".26"/>
+    <circle cx="676" cy="112" r="0.9" opacity=".18"/>
+    <circle cx="722" cy="42" r="1.4" opacity=".3"/>
+    <circle cx="704" cy="206" r="0.8" opacity=".16"/>
+    <circle cx="742" cy="300" r="1.1" opacity=".2"/>
+    <circle cx="590" cy="336" r="0.9" opacity=".14"/>
+    <circle cx="1236" cy="42" r="1.1" opacity=".24"/>
+    <circle cx="1252" cy="356" r="1.2" opacity=".22"/>
+    <circle cx="748" cy="150" r="0.8" opacity=".18"/>
+    <circle cx="560" cy="142" r="1" opacity=".12"/>
+    <circle cx="640" cy="252" r="0.8" opacity=".14"/>
+  </g>
+
+  <!-- orbit motif -->
+  <g stroke="#2A3140" fill="none">
+    <ellipse cx="1010" cy="96" rx="188" ry="52" transform="rotate(-16 1010 96)"/>
+    <ellipse cx="1010" cy="96" rx="142" ry="34" transform="rotate(-16 1010 96)" opacity=".55"/>
+  </g>
+  <circle cx="1176" cy="66" r="4" fill="#E0A24A"/>
+  <circle cx="844" cy="130" r="2.4" fill="#5E8F8B"/>
+
+  <!-- masthead -->
+  <rect x="64" y="56" width="9" height="9" fill="#E0A24A"/>
+  <text x="86" y="66" class="mono" font-size="17" letter-spacing="3.6" fill="#E0A24A">PERSONAL MANIFEST / 2026</text>
+
+  <text x="60" y="222" class="sans" font-size="124" font-weight="800" letter-spacing="-4" fill="#F4E7CE">JAVA</text>
+  <text x="60" y="330" class="sans" font-size="124" font-weight="800" letter-spacing="-4" fill="#F4E7CE">KING</text>
+  <text x="424" y="330" class="sans" font-size="124" font-weight="800" letter-spacing="-2" fill="none" stroke="#E0A24A" stroke-width="2.2">84</text>
+
+  <line x1="64" y1="360" x2="700" y2="360" stroke="#2A3140" stroke-width="1.2"/>
+  <line x1="64" y1="360" x2="150" y2="360" stroke="#E0A24A" stroke-width="2.4"/>
+  <text x="64" y="388" class="mono" font-size="16" letter-spacing="2.2" fill="#8A94A6">AI SYSTEMS / AUTOMATION / DEVELOPER TOOLS</text>
+
+  <!-- bounty ticket -->
+  <g>
+    <rect x="760" y="52" width="456" height="292" fill="#171A20" stroke="#39414F" stroke-width="1.2"/>
+    <rect x="760" y="52" width="456" height="4" fill="#C95A45"/>
+    <text x="788" y="92" class="mono" font-size="16" letter-spacing="2.6" fill="#E0A24A">BOUNTY TICKET</text>
+    <text x="1188" y="92" class="mono" font-size="16" letter-spacing="1.6" fill="#8A94A6" text-anchor="end">NO. 0084</text>
+    <line x1="788" y1="108" x2="1188" y2="108" stroke="#2A3140"/>
+
+    <text x="788" y="140" class="mono" font-size="14" letter-spacing="2.4" fill="#6F7A8C">ROLE</text>
+    <text x="880" y="140" class="mono" font-size="16" letter-spacing="1.2" fill="#F4E7CE">BACKEND / AI SYSTEMS</text>
+
+    <text x="788" y="174" class="mono" font-size="14" letter-spacing="2.4" fill="#6F7A8C">STACK</text>
+    <text x="880" y="174" class="mono" font-size="16" letter-spacing="1.2" fill="#F4E7CE">PYTHON / GO / JAVA</text>
+
+    <text x="788" y="208" class="mono" font-size="14" letter-spacing="2.4" fill="#6F7A8C">FOCUS</text>
+    <text x="880" y="208" class="mono" font-size="16" letter-spacing="1.2" fill="#F4E7CE">AGENTS / CRAWLERS / APIs</text>
+
+    <text x="788" y="242" class="mono" font-size="14" letter-spacing="2.4" fill="#6F7A8C">STATUS</text>
+    <circle cx="886" cy="237" r="4" fill="#5E8F8B"/>
+    <text x="900" y="242" class="mono" font-size="16" letter-spacing="1.2" fill="#5E8F8B">ACTIVE / SHIPPING</text>
+
+    <!-- barcode -->
+    <g fill="#F4E7CE" opacity=".72">
+      <rect x="788" y="266" width="3" height="34"/><rect x="795" y="266" width="1.4" height="34"/>
+      <rect x="801" y="266" width="5" height="34"/><rect x="810" y="266" width="1.4" height="34"/>
+      <rect x="816" y="266" width="2.4" height="34"/><rect x="823" y="266" width="4" height="34"/>
+      <rect x="831" y="266" width="1.4" height="34"/><rect x="837" y="266" width="3" height="34"/>
+      <rect x="844" y="266" width="1.4" height="34"/><rect x="850" y="266" width="5" height="34"/>
+      <rect x="859" y="266" width="2.4" height="34"/><rect x="866" y="266" width="1.4" height="34"/>
+      <rect x="872" y="266" width="4" height="34"/><rect x="880" y="266" width="1.4" height="34"/>
+      <rect x="886" y="266" width="3" height="34"/><rect x="893" y="266" width="1.4" height="34"/>
+      <rect x="899" y="266" width="5" height="34"/><rect x="908" y="266" width="2.4" height="34"/>
+      <rect x="915" y="266" width="1.4" height="34"/><rect x="921" y="266" width="4" height="34"/>
+      <rect x="929" y="266" width="1.4" height="34"/><rect x="935" y="266" width="3" height="34"/>
+      <rect x="942" y="266" width="1.4" height="34"/><rect x="948" y="266" width="5" height="34"/>
+      <rect x="957" y="266" width="2.4" height="34"/><rect x="964" y="266" width="1.4" height="34"/>
+      <rect x="970" y="266" width="4" height="34"/><rect x="978" y="266" width="1.4" height="34"/>
+      <rect x="984" y="266" width="3" height="34"/><rect x="991" y="266" width="1.4" height="34"/>
+      <rect x="997" y="266" width="5" height="34"/><rect x="1006" y="266" width="2.4" height="34"/>
+      <rect x="1013" y="266" width="1.4" height="34"/><rect x="1019" y="266" width="4" height="34"/>
+      <rect x="1027" y="266" width="1.4" height="34"/><rect x="1033" y="266" width="3" height="34"/>
+      <rect x="1040" y="266" width="1.4" height="34"/><rect x="1046" y="266" width="5" height="34"/>
+      <rect x="1055" y="266" width="2.4" height="34"/><rect x="1062" y="266" width="1.4" height="34"/>
+      <rect x="1068" y="266" width="4" height="34"/><rect x="1076" y="266" width="1.4" height="34"/>
+      <rect x="1082" y="266" width="3" height="34"/><rect x="1089" y="266" width="1.4" height="34"/>
+      <rect x="1095" y="266" width="5" height="34"/>
+    </g>
+    <text x="1188" y="292" class="mono" font-size="13" letter-spacing="1.6" fill="#6F7A8C" text-anchor="end">JK-84 / BEBOP NOIR</text>
+
+    <line x1="1132" y1="52" x2="1132" y2="344" stroke="#2A3140" stroke-dasharray="4 5"/>
+    <text x="1160" y="212" class="mono" font-size="13" letter-spacing="3" fill="#8A94A6" transform="rotate(-90 1160 212)" text-anchor="middle">ADMIT ONE</text>
+  </g>
+
+  <text x="1216" y="388" class="mono" font-size="16" letter-spacing="2.2" fill="#E0A24A" text-anchor="end">GITHUB.COM/JAVAKING84</text>
+</svg>

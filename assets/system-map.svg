@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="mtitle mdesc">
+  <title id="mtitle">JavaKing84 — system map</title>
+  <desc id="mdesc">Four builds mapped as input, system and output: agent runtime, recruiting loop, inventory core and news pipeline.</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; }
+    </style>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#5E8F8B"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="340" fill="#0B1018"/>
+  <rect width="4" height="340" fill="#E0A24A"/>
+
+  <rect x="64" y="34" width="8" height="8" fill="#E0A24A"/>
+  <text x="84" y="43" class="mono" font-size="17" letter-spacing="3.4" fill="#E0A24A">SYSTEM MAP</text>
+  <text x="1216" y="43" class="mono" font-size="14" letter-spacing="2" fill="#6F7A8C" text-anchor="end">INPUT / SYSTEM / OUTPUT</text>
+  <line x1="64" y1="60" x2="1216" y2="60" stroke="#2A3140"/>
+
+  <!-- row 01 -->
+  <text x="64" y="101" class="mono" font-size="13" letter-spacing="1.4" fill="#4E5868">01</text>
+  <text x="96" y="101" class="mono" font-size="16" letter-spacing="1.4" fill="#8A94A6">CLIPS + AUDIO</text>
+  <line x1="360" y1="95" x2="404" y2="95" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <rect x="426" y="74" width="420" height="42" fill="#171A20" stroke="#39414F" stroke-width="1.2"/>
+  <rect x="426" y="74" width="5" height="42" fill="#E0A24A"/>
+  <text x="448" y="101" class="mono" font-size="18" letter-spacing="2.2" fill="#F4E7CE">AGENT RUNTIME</text>
+  <line x1="864" y1="95" x2="908" y2="95" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <text x="930" y="101" class="mono" font-size="16" letter-spacing="1.4" fill="#5E8F8B">CUT + QC REPORT</text>
+
+  <!-- row 02 -->
+  <text x="64" y="160" class="mono" font-size="13" letter-spacing="1.4" fill="#4E5868">02</text>
+  <text x="96" y="160" class="mono" font-size="16" letter-spacing="1.4" fill="#8A94A6">RESUMES / EMAIL</text>
+  <line x1="360" y1="154" x2="404" y2="154" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <rect x="426" y="133" width="420" height="42" fill="#171A20" stroke="#39414F" stroke-width="1.2"/>
+  <rect x="426" y="133" width="5" height="42" fill="#C95A45"/>
+  <text x="448" y="160" class="mono" font-size="18" letter-spacing="2.2" fill="#F4E7CE">RECRUITING LOOP</text>
+  <line x1="864" y1="154" x2="908" y2="154" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <text x="930" y="160" class="mono" font-size="16" letter-spacing="1.4" fill="#5E8F8B">SHORTLIST / SLOTS</text>
+
+  <!-- row 03 -->
+  <text x="64" y="219" class="mono" font-size="13" letter-spacing="1.4" fill="#4E5868">03</text>
+  <text x="96" y="219" class="mono" font-size="16" letter-spacing="1.4" fill="#8A94A6">BARCODE SCANS</text>
+  <line x1="360" y1="213" x2="404" y2="213" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <rect x="426" y="192" width="420" height="42" fill="#171A20" stroke="#39414F" stroke-width="1.2"/>
+  <rect x="426" y="192" width="5" height="42" fill="#5E8F8B"/>
+  <text x="448" y="219" class="mono" font-size="18" letter-spacing="2.2" fill="#F4E7CE">INVENTORY CORE</text>
+  <line x1="864" y1="213" x2="908" y2="213" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <text x="930" y="219" class="mono" font-size="16" letter-spacing="1.4" fill="#5E8F8B">STOCK LEDGER</text>
+
+  <!-- row 04 -->
+  <text x="64" y="278" class="mono" font-size="13" letter-spacing="1.4" fill="#4E5868">04</text>
+  <text x="96" y="278" class="mono" font-size="16" letter-spacing="1.4" fill="#8A94A6">TECH ARTICLES</text>
+  <line x1="360" y1="272" x2="404" y2="272" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <rect x="426" y="251" width="420" height="42" fill="#171A20" stroke="#39414F" stroke-width="1.2"/>
+  <rect x="426" y="251" width="5" height="42" fill="#E0A24A"/>
+  <text x="448" y="278" class="mono" font-size="18" letter-spacing="2.2" fill="#F4E7CE">NEWS PIPELINE</text>
+  <line x1="864" y1="272" x2="908" y2="272" stroke="#5E8F8B" stroke-width="1.2" marker-end="url(#ar)"/>
+  <text x="930" y="278" class="mono" font-size="16" letter-spacing="1.4" fill="#5E8F8B">FEISHU CARD</text>
+
+  <line x1="64" y1="304" x2="1216" y2="304" stroke="#2A3140"/>
+  <text x="64" y="328" class="mono" font-size="13" letter-spacing="2" fill="#6F7A8C">SAME CONTRACT — TESTS / DELIVERY NOTES / EXPLICIT BLOCKED</text>
+  <text x="1216" y="328" class="mono" font-size="13" letter-spacing="2" fill="#6F7A8C" text-anchor="end">JK-84</text>
+</svg>
