@@ -25,7 +25,7 @@
 | 项目 | 结果 |
 |---|---|
 | README | 85 行，5 个章节：LOADOUT / SYSTEM MAP / SELECTED WORK / HOW I BUILD / SIGNAL |
-| 视觉识别 | BEBOP NOIR：深空藏青 + 象牙白 + 琥珀，统一 8 个 SVG |
+| 视觉识别 | BEBOP NOIR：深空藏青 + 象牙白 + 琥珀，统一 7 个 SVG |
 | 头图 | `assets/header.svg`：JAVA KING 84 字标 + 赏金票据 + 轨道 / 星点 |
 | 系统地图 | `assets/system-map.svg`：4 个项目的输入 → 系统 → 输出 |
 | 项目展示 | 4 个 CASE 票根 + 一句话定位 + 技术 chips + 证据行 |
@@ -50,7 +50,7 @@
 | 高清头像素材 | ✅ | 1600×1035 / 1357×1920 原图；512×512 WebP + JPEG；`avatar/avatar-preview.png` |
 | 个人品牌视觉规范 | ✅ | `docs/DESIGN_SYSTEM.md`：色板、字体、版式、SVG 约束、响应式 |
 | Profile README | ✅ | `README.md`，85 行 |
-| SVG 素材 | ✅ | 8 个文件全部 XML 有效，0.5–6.7 KB |
+| SVG 素材 | ✅ | 7 个文件全部 XML 有效，0.5–6.7 KB |
 | 项目信息 | ✅ | 4 个 CASE 的功能、技术、数字均可回溯到 README / 提交 |
 | 桌面视觉验收 | ✅ | 1920 / 1440 / 1366，Light + Dark，无溢出无破图 |
 | 移动端视觉验收 | ✅ | 390 / 430，无横向溢出 |

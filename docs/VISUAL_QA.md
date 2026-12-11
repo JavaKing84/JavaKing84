@@ -68,7 +68,7 @@
 ## 5. 链接与资源检查
 
 - README 内 9 个外部 URL 全部返回 HTTP 200（GitHub API 验证）。
-- 8 个 SVG 全部通过 XML 解析，单文件 0.5–6.7 KB。
+- 7 个 SVG 全部通过 XML 解析，单文件 0.5–6.7 KB。
 - 7 张 README 图片在本地渲染中 `naturalWidth > 0`，无破图。
 - 无第三方统计卡片、无 shields.io 动态徽章、无外部字体，因此不存在服务失效导致页面难看的问题。
 

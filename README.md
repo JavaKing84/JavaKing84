@@ -58,7 +58,7 @@ Python / Go / Java · AI agents, automation pipelines, backend services.
 
 <img src="assets/case-04.svg" alt="Case 04" height="28"> &nbsp;**[TechRadar_Digest](https://github.com/JavaKing84/TechRadar_Digest)** · `Python` · MulanPSL-2.0
 
-抓科技媒体正文 → 大模型生成中文摘要 → 飞书图文卡片推群。Camoufox 指纹浏览器处理反爬，SQLite 去重队列保证每篇只推一次，卡片配图走飞书应用上传。
+抓科技媒体正文 → 大模型生成中文摘要 → 飞书图文卡片推群。Camoufox 指纹浏览器处理反爬，SQLite 去重队列避免重复推送，卡片配图走飞书应用上传。
 
 `Camoufox` `BeautifulSoup` `LLM` `Feishu webhook` `Docker`
 
