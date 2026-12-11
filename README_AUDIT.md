@@ -1,6 +1,7 @@
 # README AUDIT — JavaKing84 Profile
 
 > 交付日期：2026-12-11 · 本地仓库：`JavaKing84/` · 首个提交：`7cb1010`
+> 已发布：https://github.com/JavaKing84/JavaKing84 · 线上验收完成
 > 本文件是“改造前 / 改造后”的总审计。项目事实见 [`docs/PROJECT_AUDIT.md`](docs/PROJECT_AUDIT.md)，视觉验收见 [`docs/VISUAL_QA.md`](docs/VISUAL_QA.md)。
 
 ---
@@ -20,10 +21,11 @@
 
 ---
 
-## 2. 改造后（本地）
+## 2. 改造后（已发布）
 
 | 项目 | 结果 |
 |---|---|
+| 线上地址 | https://github.com/JavaKing84（同名公开仓库已创建） |
 | README | 85 行，5 个章节：LOADOUT / SYSTEM MAP / SELECTED WORK / HOW I BUILD / SIGNAL |
 | 视觉识别 | BEBOP NOIR：深空藏青 + 象牙白 + 琥珀，统一 7 个 SVG |
 | 头图 | `assets/header.svg`：JAVA KING 84 字标 + 赏金票据 + 轨道 / 星点 |
@@ -32,7 +34,9 @@
 | 页脚 | `assets/footer.svg`：MAKE IT WORK. PROVE IT WORKS. |
 | 技术栈 | 6 组，全部来自仓库 README / 代码 |
 | 外部依赖 | 0（无统计卡片、无 shields.io、无外部字体） |
-| 头像 | 2 个 512×512 候选 + 圆形 128/64/32 px 预览 |
+| 头像 | 2 个 512×512 候选 + 圆形预览；**已上传 candidate-a** |
+| Bio | `Python / Go / Java · AI agents, automation and backend systems. Evidence-first builder.` |
+| Pinned | 6 个仓库已 Pin（00_skiill_ku / ai_hr_robot / clothing / JobPulse / TechRadar_Digest / fasthttps） |
 | 文档 | 设计规范、项目审计、视觉验收、发布指南各 1 份 |
 
 代表截图：[desktop.png](preview/desktop.png) · [mobile.png](preview/mobile.png)
@@ -55,6 +59,7 @@
 | 桌面视觉验收 | ✅ | 1920 / 1440 / 1366，Light + Dark，无溢出无破图 |
 | 移动端视觉验收 | ✅ | 390 / 430，无横向溢出 |
 | 外部链接检查 | ✅ | 9 个 URL 全部 HTTP 200 |
+| 头像 / Bio / Pin | ✅ | 已在 GitHub 账户生效；线上截图复核 |
 | 交付文档 | ✅ | 4 份 docs + 本文件 |
 
 ---
@@ -126,13 +131,15 @@ README_AUDIT.md
 
 ---
 
-## 8. 尚未完成 / 需要人工操作
+## 8. 已完成 / 保留说明
 
-1. **未创建 `JavaKing84/JavaKing84` 远程仓库**：按任务要求等待确认，未推送。
-2. **未上传头像**：GitHub 头像是账户级设置，README 无法修改。
-3. **未修改 Bio / 网站 / 社交链接 / Profile status**：需要账户级操作。
-4. **未 Pin 仓库**：需要主页 Customize your pins 操作。
-5. 发布后需在真实 GitHub 页面补一次线上截图验收（本地预览不能完全替代）。
+1. **已创建 `JavaKing84/JavaKing84` 公开仓库**，`main` 分支已推送。
+2. **已上传头像** `avatar/candidate-a.jpg`，线上头像已变为 Spike Spiegel。
+3. **已更新 Bio**，与设计方案一致。
+4. **已 Pin 6 个仓库**：`00_skiill_ku`、`ai_hr_robot`、`clothing`、`JobPulse`、`TechRadar_Digest`、`fasthttps`。
+5. **保留为空**：Location、Website、社交链接、Profile status——没有可靠信息或非必要，避免编造。
+6. 未创建 PAT；使用环境中已有的 GitHub 会话完成账户操作，令牌未打印、未落盘。
+7. 线上截图见 `preview/live-desktop.png` 与 `preview/live-mobile.png`。
 
 ---
 
@@ -149,7 +156,7 @@ README_AUDIT.md
 
 ## 10. 发布
 
-见 [`docs/PUBLISH_GUIDE.md`](docs/PUBLISH_GUIDE.md)。最短路径：
+已完成。仓库地址：https://github.com/JavaKing84/JavaKing84。操作记录见 [`docs/PUBLISH_GUIDE.md`](docs/PUBLISH_GUIDE.md)。
 
 ```bash
 cd JavaKing84

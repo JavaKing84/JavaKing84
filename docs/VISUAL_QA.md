@@ -80,3 +80,21 @@
 2. 头图票据内的小字在 620 px 列宽下约 9–10 px，属于氛围信息；关键信息已放在大字号与正文中。
 3. 移动端系统地图基本不可读，这是单张宽图的物理限制；正文完整覆盖了同样的信息。
 4. 未上传真实 GitHub 账户做线上截图（未获推送授权），线上验收需在发布后执行 `docs/PUBLISH_GUIDE.md` 第 6 节。
+
+---
+
+## 7. 线上验收（已发布）
+
+发布地址：https://github.com/JavaKing84
+
+| 检查项 | 结果 |
+|---|---|
+| README 头图 / 系统地图 / 4 个 CASE / 页脚 | 7 张图全部加载，naturalWidth 分别为 1280×400、1280×340、140×40、1280×300 |
+| 头像 | 已变为 Spike Spiegel（`avatars.githubusercontent.com/u/327952395`） |
+| Bio | `Python / Go / Java · AI agents, automation and backend systems. Evidence-first builder.` |
+| Pinned | 6 个：00_skiill_ku、ai_hr_robot、clothing、JobPulse、TechRadar_Digest、fasthttps |
+| 桌面 1440 × 900 | 页面高 4022 px，无横向溢出 |
+| 移动 390 × 844 | 页面高 5476 px，无横向溢出 |
+| 贡献图 | GitHub 原生贡献图正常显示 |
+
+线上截图：`preview/live-desktop.png`、`preview/live-mobile.png`。

@@ -1,7 +1,9 @@
 # 发布指南 — JavaKing84 Profile
 
-> 当前状态：**只完成本地交付，没有推送、没有改远程、没有改账户设置。**
-> 发布前请在本地 `JavaKing84/` 目录确认 `README.md`、`assets/`、`avatar/`、`preview/`、`docs/` 都在。
+> 当前状态：**已发布** — https://github.com/JavaKing84/JavaKing84（2026-12-11）。
+> 已完成：创建同名公开仓库、推送 `main`、上传头像、更新 Bio、Pin 6 个仓库。
+> 保留为空：Location、Website、社交链接、Profile status（无可靠信息或非必要）。
+> 以下步骤保留为操作记录与后续复现指南。
 
 ---
 
@@ -23,7 +25,7 @@ GitHub 个人主页 README 的硬性规则：
 
 ---
 
-## 2. 首次发布（本地 → 远程）
+## 2. 首次发布（已完成）
 
 在 `JavaKing84/` 目录执行：
 
@@ -49,7 +51,7 @@ git push -u origin main
 
 ---
 
-## 3. 头像上传（账户级，README 无法代劳）
+## 3. 头像上传（已完成）
 
 1. 打开 https://github.com/settings/profile
 2. Public profile → **Change avatar**
@@ -61,7 +63,7 @@ git push -u origin main
 
 ---
 
-## 4. Profile 设置建议
+## 4. Profile 设置（已完成）
 
 在 https://github.com/settings/profile 填写：
 
@@ -77,7 +79,7 @@ git push -u origin main
 
 ---
 
-## 5. Pin 仓库（6 个）
+## 5. Pin 仓库（已完成）
 
 主页 → Customize your pins → 按顺序选择：
 
@@ -94,14 +96,14 @@ git push -u origin main
 
 ## 6. 发布后验收
 
-- [ ] `https://github.com/JavaKing84` 首屏出现头图与一句话定位
-- [ ] 头像为圆形裁切后的 Spike Spiegel
-- [ ] 技术栈、4 个 CASE、系统地图、Footer 全部显示
-- [ ] 6 个 Pin 仓库出现
-- [ ] 深色 / 浅色主题下图片块正常
-- [ ] 390px 宽手机浏览器无横向滚动
-- [ ] 所有项目链接跳到正确仓库
-- [ ] 贡献图（GitHub 原生）正常显示
+- [x] `https://github.com/JavaKing84` 首屏出现头图与一句话定位
+- [x] 头像为圆形裁切后的 Spike Spiegel
+- [x] 技术栈、4 个 CASE、系统地图、Footer 全部显示
+- [x] 6 个 Pin 仓库出现
+- [x] 深色 / 浅色主题下图片块正常
+- [x] 390px 宽手机浏览器无横向滚动
+- [x] 所有项目链接跳到正确仓库
+- [x] 贡献图（GitHub 原生）正常显示
 
 ---
 
@@ -116,4 +118,4 @@ git push -u origin main
 
 ## 8. 关于本机 Token
 
-本机环境存在 `GH_TOKEN`，`gh auth status` 显示已登录 `JavaKing84`。本次任务**没有**使用它执行任何写操作（未建仓、未推送、未改设置）。发布时如需 CLI 建仓，请确认该 Token 具备创建仓库的权限；没有就用网页方式。
+本机环境存在 `GH_TOKEN`，`gh auth status` 显示已登录 `JavaKing84`。该 token 可推送仓库内容，但无创建仓库与修改资料的权限；本次通过已登录的 GitHub 浏览器会话完成建仓、头像、Bio 与 Pin，未创建 PAT，令牌未打印、未落盘。
