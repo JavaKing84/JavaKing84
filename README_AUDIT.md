@@ -143,7 +143,7 @@ README_AUDIT.md
         28 files changed, 833 insertions(+)
 ```
 
-提交仅存在于本地 `JavaKing84/.git`，没有 remote、没有 push。
+后续文档与对比截图提交见本地 `git log`。没有 remote、没有 push。
 
 ---
 
