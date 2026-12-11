@@ -77,7 +77,7 @@ Python / Go / Java · AI agents, automation pipelines, backend services.
 ## 05 / SIGNAL
 
 - GitHub — [github.com/JavaKing84](https://github.com/JavaKing84)
-- All repositories — [7 public repos](https://github.com/JavaKing84?tab=repositories)
+- All repositories — [public repositories](https://github.com/JavaKing84?tab=repositories)
 - Also on GitHub — [JobPulse](https://github.com/JavaKing84/JobPulse)（Boss 直聘 AI 岗位日报）· [fasthttps](https://github.com/JavaKing84/fasthttps)（Go Web 服务器 / 反向代理，GPL-2.0）· [go_basic_study](https://github.com/JavaKing84/go_basic_study)（Go 学习示例）
 
 合作、提问或指出问题，直接在对应仓库开 issue。
