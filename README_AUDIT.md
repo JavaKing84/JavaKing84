@@ -26,7 +26,7 @@
 | 项目 | 结果 |
 |---|---|
 | 线上地址 | https://github.com/JavaKing84（同名公开仓库已创建） |
-| README | 85 行，5 个章节：LOADOUT / SYSTEM MAP / SELECTED WORK / HOW I BUILD / SIGNAL |
+| README | 99 行，6 个章节：LOADOUT / SYSTEM MAP / SELECTED WORK / HOW I BUILD / UPSTREAM / SIGNAL（UPSTREAM 于 2026-12-13 新增） |
 | 视觉识别 | BEBOP NOIR：深空藏青 + 象牙白 + 琥珀，统一 7 个 SVG |
 | 头图 | `assets/header.svg`：JAVA KING 84 字标 + 赏金票据 + 轨道 / 星点 |
 | 系统地图 | `assets/system-map.svg`：4 个项目的输入 → 系统 → 输出 |

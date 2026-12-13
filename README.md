@@ -74,7 +74,21 @@ Python / Go / Java · AI agents, automation pipelines, backend services.
 
 ---
 
-## 05 / SIGNAL
+## 05 / UPSTREAM
+
+不只写自己的仓库。向上游提交的改动，按真实状态标注：
+
+**[kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)** · `17.6k ★` · 5.7k forks · DeepSeek Harness 社区维护版
+
+- [#421](https://github.com/kingcharleslzy-ai/dsh-purge/pull/421) — 重启不再打断在跑的轮次。定位到 `lib/web.js` 的 `spawnRestartHelper()` 在 spawn 后 250ms 直接 `process.exit(0)`，与一轮对话撞上就必然把那一轮杀掉。补 `lib/idle-guard.js`（会话库 mtime 窗口 + 以本进程启动时刻为下界）、`/dsh-purge/restart` 的 deferred 语义与 `force` 逃逸，19 项回归用例。维护者 review 已通过，**待合并**。
+
+全部提交记录：[github.com/pulls?q=author:JavaKing84](https://github.com/pulls?q=is%3Apr+author%3AJavaKing84)
+
+> 状态不美化：未合并就写「待合并」，不提前用 merged 的口吻。
+
+---
+
+## 06 / SIGNAL
 
 - GitHub — [github.com/JavaKing84](https://github.com/JavaKing84)
 - All repositories — [public repositories](https://github.com/JavaKing84?tab=repositories)
